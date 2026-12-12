@@ -5,6 +5,7 @@
 [![Forks][forks-shield]][forks-url]
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
+[![MIT License][license-shield]][license-url]
 
 
 
@@ -226,7 +227,7 @@ Contributions are welcome. If you have a suggestion or fix, fork the repo and op
 <!-- LICENSE -->
 ## License
 
-No license is currently specified for this repository. Audio assets in `sfx/` are CC0 (public domain); see [Acknowledgments](#acknowledgments) for sources and credits.
+Distributed under the MIT License. See `LICENSE` for more information. Audio assets in `sfx/` are CC0 (public domain); see [Acknowledgments](#acknowledgments) for sources and credits.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -275,6 +276,8 @@ Tools and references:
 [stars-url]: https://github.com/skfallin/repo/stargazers
 [issues-shield]: https://img.shields.io/github/issues/skfallin/repo.svg?style=for-the-badge
 [issues-url]: https://github.com/skfallin/repo/issues
+[license-shield]: https://img.shields.io/github/license/skfallin/repo.svg?style=for-the-badge
+[license-url]: https://github.com/skfallin/repo/blob/main/LICENSE
 [product-screenshot]: images/screenshot.png
 [Python-badge]: https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
 [Python-url]: https://www.python.org/
